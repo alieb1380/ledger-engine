@@ -1,0 +1,13 @@
+{
+  "op": "post",
+  "entry": {
+    "entry_id": "J-1001",
+    "timestamp": "2026-01-15T12:00:00Z",
+    "idempotency_key": "sample-reservation-1",
+    "description": "Simulated equity funding",
+    "postings": [
+      {"account": "CASH", "debit": "200"},
+      {"account": "EQUITY", "credit": "200"}
+    ]
+  }
+}
